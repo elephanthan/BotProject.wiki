@@ -16,11 +16,33 @@
 | ScanSleep  | 비콘을 스캔하는 사이의 간격 <br> ex) 3초 -> 비콘을 3초마다 스캔함  |
 | ExpirationTime  | 비콘 Region의 유효시간 <br> ex) 5초 -> 비콘 Region의 유효시간은 5초로서 해당 Region에 enter하는 순간 일단 5초간 유효하며 exit이 발생하지 않음  |
 | DiscontinuosScan  | 불연속적으로 스캔하는지에 대한 변수 <br> 기본값 : false  |
-| RangingTimeOut  | Background에서 Ranging 작동시 기본적으로 10초만 Ranging작업이 이루어지는데, <br> 이를 무시할 것인지에 대한 변수  <br>기본값 false (10초만 Ranging함)  |
+| RangingTimeOut  | Background에서 Ranging 작동시 기본적으로 10초만 Ranging작업이 이루어지는데, 이를 무시할 것인지에 대한 변수  <br>기본값 false (10초만 Ranging함)  |
 
 ### 3. 비콘 설정에 따른 정보
 #### 3-1 tx
-[[images/beacon_info_tx.png]]
+| 신호세기(tx-power)  | 신호도달거리  |
+|:----:|:---:|
+| -20dbm  | 3.5m |
+| -16dbm  | 7m |
+| -12dbm  | 15m |
+| -8dbm  | 30m (기본값) |
+| -4dbm  | 40m |
+| 0dbm  | 50m |
+| 4dbm  | 60m |
 
 #### 3-2 interval
-[[images/beacon_info_interval.png]]
+| 신호주기(interval)  | 1초당 전송 횟수  |
+|:----:|:---:|
+| 100ms  | 10회 |
+| 100ms  | 10회 |
+| 100ms  | 10회 |
+| 100ms  | 10회 |
+| 100ms  | 10회 |
+| 100ms  | 10회 |
+| 100ms  | 10회 |
+| -16dbm  | 7m |
+| -12dbm  | 15m |
+| -8dbm  | 30m (기본값) |
+| -4dbm  | 40m |
+| 0dbm  | 50m |
+| 4dbm  | 60m |
