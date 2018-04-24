@@ -1,1 +1,3 @@
-test
+[[images/test_record1.png]]
+
+[[images/test_record1.png]]
