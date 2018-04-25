@@ -51,14 +51,16 @@
 
 | 번호  | 경과 시간  | 결과  | 시나리오  |
 |:----:|:---:|:----:|:---|
-| 1 | 0초, 0초 | ○ | A in - B in |
-| 1 | 0초, 0초 | ○ | A in - B in |
-| 1 | 0초, 0초 | ○ | A in - B in |
-| 1 | 0초, 0초 | ○ | A in - B in |
-| 1 | 0초, 0초 | ○ | A in - B in |
-| 1 | 0초, 0초 | ○ | A in - B in |
-| 1 | 0초, 0초 | ○ | A in - B in |
-| 1 | 0초, 0초 | ○ | A in - B in |
-| 1 | 0초, 0초 | ○ | A in - B in |
-| 2 | Ranging_04-24 17:27:34.txt | X | A in – A out – X – X |
-| 3 | Ranging_04-24 17:29:42.txt | X | A in – A out – X – X |
+| 1 | 0초, 4초 | ○ | A in - B in |
+| 2 | 0초, 0초 | ○ | A in - B in |
+| 3 | 0초, 0초 | ○ | A in - B in |
+| 4 | 0초, 9초 | ○ | A in - B in |
+| 5 | 0초, 0초 | ○ | A in - B in |
+| 6 | 0초, 0초 | ○ | A in - B in |
+| 7 | 0초, 0초 | ○ | A in - B in |
+| 8 | 7초, 0초 | ○ | A in - B in |
+| 9 | 0초, 5초 | ○ | A in - B in |
+| 10 | 0초, 0초 | ○ | A in - B in |
+
+- Max time = 5sec
+- Avg time = 1.6sec
