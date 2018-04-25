@@ -63,4 +63,16 @@
 | 10 | 0초, 0초 | ○ | A in - B in |
 
 - Max time = 9sec
-- Avg time = 2.5sec
+- Avg time = 1.25sec
+
+### Case #5(1,3,60,F,F) - Monitoring
+- 예상 시나리오 A in - B in
+
+| 번호  | 경과 시간  | 결과  | 시나리오  |
+|:----:|:---:|:----:|:---|
+| 1 | 10초, 0초 | ○ | A in - B in |
+| 2 | 4초, 20초 | ○ | A in - B in |
+| 3 | 20초, 10초 | ○ | A in - B in |
+
+- Max time = 20sec
+- Avg time = 10.5sec
