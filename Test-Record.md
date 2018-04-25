@@ -63,4 +63,4 @@
 | 10 | 0초, 0초 | ○ | A in - B in |
 
 - Max time = 9sec
-- Avg time = 1.6sec
+- Avg time = 2.5sec
