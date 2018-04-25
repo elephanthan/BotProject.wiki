@@ -15,7 +15,9 @@
 | 9 | Ranging_04-24 14:19:05.txt | ○ | A in – A out – B in – B out |
 | 10 | Ranging_04-24 14:20:24.txt | Ⅹ | A in – A out - Ⅹ - Ⅹ
 
-### Case #2(1,1,5,F,F) 예상 시나리오 A in - A out - B in - B out
+### Case #2(1,1,5,F,F) 
+- 예상 시나리오 A in - A out - B in - B out
+
 | 번호  | Logfile name  | 결과  | 시나리오  |
 |:----:|:---:|:----:|:---|
 | 1 | Ranging_04-24 15:55:58.txt | X | A in – A out – X – X |
@@ -24,6 +26,7 @@
 
 ### Case #3(1,2,5,F,F) 
 - 예상 시나리오 A in - A out - B in - B out
+
 | 번호  | Logfile name  | 결과  | 시나리오  |
 |:----:|:---:|:----:|:---|
 | 1 | Ranging_04-24 16:06:32.txt | X | Ⅹ - Ⅹ – B in – B out |
@@ -36,6 +39,7 @@
 
 ### Case #4(1,1,1,F,F) 
 - 예상 시나리오 A in - A out - B in - B out
+
 | 번호  | Logfile name  | 결과  | 시나리오  |
 |:----:|:---:|:----:|:---|
 | 1 | Ranging_04-24 17:26:15.txt | X | A in – A out – X – X |
