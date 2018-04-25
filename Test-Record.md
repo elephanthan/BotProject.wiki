@@ -65,7 +65,7 @@
 - Max time = 9sec
 - Avg time = 1.25sec
 
-### Case #5(1,3,60,F,F) - Monitoring
+### Case #6(1,1,60,F,F) - Monitoring
 - 예상 시나리오 A in - B in
 
 | 번호  | 경과 시간  | 결과  | 시나리오  |
