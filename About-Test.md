@@ -8,6 +8,11 @@
 - A구역 B구역을 각각 UUID(기본값, 기본값), major(701, 702)으로 값을 넣어 설정하였다.
 - 예상 시나리오는 Ranging은 A in - A out - B in - B out, Monitoring은 A in - B in 으로 만들었다.
 - 모든 케이스에서 사용된 비콘은 A구역, B구역 각각 3개를 사용하여 총 6개를 사용하였다.
+- SDK의 일부 설정값들을 바꾸어가며 진행하였다.
+  - ExpirationTime과 ScanSleep 값을 바꾸어가며 진행하였다. 
+  - ScanDuration값은 스캔하는데 걸리는 시간이 1초면 적당한 것 같아서 바꾸지 않았다. 
+  - DiscontinuousScan값은 SDK 개발사에서 명시한 기기에 해당하지 않아서 false에서 바꾸지 않았다.
+  - RangingTimeOut를 true로 주면 계속 Ranging을 하도록 하기 때문에 베터리소모가 너무 심할 것이라고 판단하여 바꾸지 않았다.
 
 ## 3. Case Format
 - 양식은 모두 Case#{케이스 순서}({ScanDuration}, {ScanSleep}, {ExpirationTime}, {DiscountinuosScan}, {RangingTimeOut}) - {Ranging or Monitoring}으로 동일하다.
@@ -22,11 +27,6 @@
   - Max time : A in, B in 이벤트를 받기 전까지 기다린 시간 중 가장 오래 걸린 시간
   - Avg time : A in 10회, B in 10회 총 20회의 in 이벤트를 받기 전 까지 기다린 시간들의 총합을 20으로 나눈 값으로 소수점 둘째 자리에서 반올림 한다.
 - Case #1 ~ Case #4에서는 Ranging을 진행하였고, Case #5 ~ Case #7에서는 Monitoring을 진행하였다. (모두 Background)
-- SDK의 일부 설정값들을 바꾸어가며 진행하였다.
-  - ExpirationTime과 ScanSleep 값을 바꾸어가며 진행하였다. 
-  - ScanDuration값은 스캔하는데 걸리는 시간이 1초면 적당한 것 같아서 바꾸지 않았다. 
-  - DiscontinuousScan값은 SDK 개발사에서 명시한 기기에 해당하지 않아서 false에서 바꾸지 않았다.
-  - RangingTimeOut를 true로 주면 계속 Ranging을 하도록 하기 때문에 베터리소모가 너무 심할 것이라고 판단하여 바꾸지 않았다.
 
 ## 5. 결과
 - ExpirationTime을 크게 설정하면 exit을 받는데 까지 오래 걸린다. 매우 적게 설정하면 enter와 exit이 구역을 벗어나지 않아도 번갈아가면서 계속 주는 이슈가 있다.
