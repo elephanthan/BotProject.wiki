@@ -1,2 +1,12 @@
 ## 1. 목적
-- 프로젝트에 필요한 Ranging 
+- 프로젝트에 필요한 비콘 신호를 관리하는 Ranging, Monitoring에 대한 작동을 파악한다.
+- Foreground 및 Background에서 각각 정상 작동하는지 파악한다.
+- Background에서의 설정 값을 바꾸어가며 가장 적절한 설정 값을 파악한다.
+
+## 2. 방법
+- 테스트1(현재 진행하고 있는 테스트)는 출퇴근 봇을 위한 비콘 테스트로서 Background Ranging, Background Monitoring를 진행했다.
+- A구역 B구역을 각각 UUID(기본값, 기본값), major(701, 702)으로 값을 넣어 설정하였다.
+- 예상 시나리오는 Ranging은 A in - A out - B in - B out, Monitoring은 A in - B in 으로 만들었다.
+
+## 3. Test Case Format
+- 양식은 모두 Case#{케이스 순서}({ScanDuration}, {ScanSleep}, {ExpirationTime}, {DiscountinuosScan}, {RangingTimeOut})
