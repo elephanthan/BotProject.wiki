@@ -8,5 +8,12 @@
 - A구역 B구역을 각각 UUID(기본값, 기본값), major(701, 702)으로 값을 넣어 설정하였다.
 - 예상 시나리오는 Ranging은 A in - A out - B in - B out, Monitoring은 A in - B in 으로 만들었다.
 
-## 3. Test Case Format
+## 3. Case Format
 - 양식은 모두 Case#{케이스 순서}({ScanDuration}, {ScanSleep}, {ExpirationTime}, {DiscountinuosScan}, {RangingTimeOut}) - {Ranging or Monitoring}으로 동일하다.
+
+## 4. 진행
+- 진행은 각 케이스마다 기본적으로 10번씩 진행하였으며, 최소로 3번 진행하고 진행하면서 가망이 없다고 판단되면 중단하였다.
+- 결과는 3가지로 분류하였다. 
+-- ○ : 예상 시나리오와 정확히 일치함
+-- △ : 예상 시나리오와 일치하지 않으나 A in - B in 순서대로 왔으며 출퇴근을 판단 가능함
+-- Ⅹ : 예상 시나리오와 일치하지 않으면서 A in - B in 순서대로 오지도 않아 출퇴근을 판단 불가능함
