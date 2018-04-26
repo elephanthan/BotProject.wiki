@@ -2,11 +2,11 @@
 
 ### 2. 비콘 SDK의 수신 신호 관리
 #### 2-1 Monitoring
-- 사용자(개발자)가 define한 beacon region에 진입 여부를 알 수 있습니다. (inside / outside / unknown 중 하나), 백그라운드에서 실행 가능합니다.
+- 사용자(개발자)가 define한 beacon region에 진입 여부를 알 수 있다. (inside / outside / unknown 중 하나), 백그라운드에서 실행 가능하다.
 #### 2-2 Ranging
-- 근거리의 비콘이 내보내는 정보를 1초 단위로 받아봅니다. (major, minor, accuracy, rssi 등등), monitoring과 함께 구현 시, 백그라운드에서 실행 가능합니다.
+- 근거리의 비콘이 내보내는 정보를 1초 단위로 받는다. (major, minor, accuracy, rssi 등등), monitoring과 함께 구현 시, 백그라운드에서 실행 가능하다.
 #### 2-3 부연 설명
-- Ranging시에 보여주는 거리정보(accuracy)는 애플의 공식문서에 따르면 약 68%의 정확도를 가지고 있습니다. (monitoring과 ranging의 백그라운드 실행 가능/불가능은 iOS에서 정해져있는 사항이며 안드로이드 SDK에도 동일하게 적용되어 있습니다.)
+- Ranging시에 보여주는 거리정보(accuracy)는 애플의 공식문서에 따르면 약 68%의 정확도를 가지고 있다. (monitoring과 ranging의 백그라운드 실행 가능/불가능은 iOS에서 정해져있는 사항이며 안드로이드 SDK에도 동일하게 적용되어 있다.)
 
 ### 2. 비콘 설정값
 | 항목  | 설명  |
