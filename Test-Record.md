@@ -1,4 +1,5 @@
-(ScanDuration, ScanSleep, ExpirationTime, DiscountinuosScan, RangingTimeOut)
+Case#number - (ScanDuration, ScanSleep, ExpirationTime, DiscountinuosScan, RangingTimeOut)
+
 ### Case #1(1,3,5,F,F) - Ranging
 - 예상 시나리오 A in - A out - B in - B out
 
