@@ -13,6 +13,7 @@
 
 ### colors.xml
 <pre><code>
+
     <resources>
         <color name="colorPrimary">#4CAF50</color>
         <color name="colorPrimaryDark">#388E3C</color>
@@ -25,4 +26,5 @@
         <color name="colorGray600">#757575</color>
         <color name="colorBlack">#000000</color>
     </resources>
+
 </code></pre>
