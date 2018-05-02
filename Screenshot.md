@@ -1,6 +1,6 @@
 ### 1.로그인창
 [[images/Screenshot1.png]]
-![test image size](/images/Screenshot1.png){:height="50%" width="50%"}
+<img src="images/Screenshot1.png" width="40%">
 
 ### 2.채팅방목록
 [[images/Screenshot2.png]]
