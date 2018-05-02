@@ -2,19 +2,19 @@
 <img src="images/Screenshot1.png" width="200">
 
 ### 2.채팅방목록
-<img src="images/Screenshot1.png" height="40%">
+<img src="images/Screenshot2.png" width="200">
 
 ### 3.채팅방내부
-[[images/Screenshot3.png]]
+<img src="images/Screenshot3.png" width="200">
 
 ### 4.채팅방내부(메뉴 드롭다운)
-[[images/Screenshot4.png]]
+<img src="images/Screenshot4.png" width="200">
 
 ### 5.내정보
-[[images/Screenshot5.png]]
+<img src="images/Screenshot5.png" width="200">
 
 ### 6.새 채팅(유저 탭)
-[[images/Screenshot6.png]]
+<img src="images/Screenshot6.png" width="200">
 
 ### 7.새 채팅(봇 탭)
-[[images/Screenshot7.png]]
+<img src="images/Screenshot7.png" width="200">
