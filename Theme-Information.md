@@ -15,7 +15,7 @@
 <pre><code>
 
 <resources>
-    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorPrimary"> #4CAF50</color>
     <color name="colorPrimaryDark">#388E3C</color>
     <color name="colorAccent">#03A9F4</color>
     <color name="colorWorks">#4CAF50</color>
