@@ -1,9 +1,9 @@
 ### 1.로그인창
 [[images/Screenshot1.png]]
-<img src="images/Screenshot1.png" width="40%">
+<img src="images/Screenshot1.png" height="40%">
 
 ### 2.채팅방목록
-[[images/Screenshot2.png]]
+<img src="images/Screenshot1.png" height="40%">
 
 ### 3.채팅방내부
 [[images/Screenshot3.png]]
