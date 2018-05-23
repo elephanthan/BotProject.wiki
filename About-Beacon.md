@@ -1,6 +1,5 @@
 ### 1. 비콘이란?
-비콘은 Bluetooth신호를 정기적으로 전송하는 작은 장치입니다. 이 신호는 특정 형식, 즉 통신 프로토콜에 의거하여 문자열과 숫자로 이루어진 신호를 브로드캐스트합니다.
-
+Beacons are small devices that enable relatively accurate location within a narrow range. Beacons periodically transmit small amounts of data within a range of approximately 70 meters, and are often used for indoor location technology.[1] Compared to devices based on Global Positioning System (GPS), beacons provide more accurate location information and can be used for indoor location. Various types of beacons exist, which can be classified based on their type of Beacon protocol, power solution and location technology.
 
 ### 2. 비콘 타입
 #### 2-1. iBeacon (Apple)
