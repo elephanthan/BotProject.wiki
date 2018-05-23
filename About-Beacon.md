@@ -50,3 +50,8 @@ Advantages:
 | <img src="images/beacon_1.png" width="100"> | Estimote <br/> (Proximity Beacon)  | Eddystone, iBeacon | 36-month | [GitHub](https://github.com/Estimote) | $25 | 사운드 태그 지원, 개발자 지원 잘 돼있음 |
 | <img src="images/beacon_3.png" width="100">  | Gimbal <br/> (Series 21)  | Eddystone, iBeacon | 22-month | X | $15 | 국내 서비스 미지원, 온도 센서 포함 |
 | <img src="images/beacon_4.jpg" width="100">  | Kontakt <br/> (Beacon) | Eddystone, iBeacon | 48-month | [GitHub](https://github.com/kontaktio) | $20 | 평범함 |
+
+### 4. 비콘 디바이스 구성요소
+
+디바이스 외형은 업체마다 디자인을 통해 차별화를 두고 있지만, 내부의 구성요소를 거의 동일
+구성요소는 Board, BLE Chipset, Battery로 구분 할 수 있습니다.
