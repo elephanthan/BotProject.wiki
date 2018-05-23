@@ -44,8 +44,7 @@ Advantages:
 ### 3. 하드웨어 제품 비교
 | 이미지  | 제조사 / 모델  | 지원 비콘 타입  | 배터리 수명<br/>(기본 설정)  | 오픈소스  | 가격  | 특징  |
 |:----:|:---:|:-----:|:-----:|:----:|:--:|:---:|
-|   | Reco / <br/>beacon starter |
-|   | 비콘의 신호 세기 단위는 dBm  |
-|   | 비콘 ID 상분류  |
-|   | 비콘 ID 중분류  |
-|   | 비콘 ID 하분류  |
+|   | Reco <br/> beacon starter | Eddystone, iBeacon | 24-month | X | $25 | 가속, 온도센서, NFC 포함 |
+|   | Estimote <br/> Proximity Beacon  | Eddystone, iBeacon | 36-month | https://github.com/Estimote | $25 | 사운드 태그 지원 |
+|   | Gimbal <br/> Series 21  | Eddystone, iBeacon | 22-month | X | $15 | 국내 서비스 미지원, 온도 센서 포함 |
+|   | Kontakt <br/> Beacon | Eddystone, iBeacon | 48-month | https://github.com/kontaktio | $20 | 평범함 |
