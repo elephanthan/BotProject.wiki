@@ -42,7 +42,7 @@ Advantages:
 - 8 Bytes of user data 
 
 ### 3. 하드웨어 제품 비교
-| 이미지  | 제조사 / 모델  | 지원 비콘 타입  | 배터리 수명<br/>(기본 설정)  | 오픈소스  | 가격  | 특징  |
+| 이미지  | 제조사 / 모델  | 지원 타입  | 배터리 수명<br/>(기본 설정)  | 오픈소스  | 가격  | 특징  |
 |:----:|:---:|:-----:|:-----:|:----:|:--:|:---:|
 | <img src="images/beacon_2.jpg" width="100"> | Reco <br/> (beacon starter) | Eddystone, iBeacon | 24-month | X | $25 | 가속, 온도센서, NFC 포함 |
 | <img src="images/beacon_1.png" width="100"> | Estimote <br/> (Proximity Beacon)  | Eddystone, iBeacon | 36-month | https://github.com/Estimote | $25 | 사운드 태그 지원 |
