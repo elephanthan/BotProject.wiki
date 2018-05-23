@@ -52,6 +52,17 @@ Advantages:
 | <img src="images/beacon_4.jpg" width="100">  | Kontakt <br/> (Beacon) | Eddystone, iBeacon | 48-month | [GitHub](https://github.com/kontaktio) | $20 | 평범함 |
 
 ### 4. 비콘 디바이스 구성요소
-
 디바이스 외형은 업체마다 디자인을 통해 차별화를 두고 있지만, 내부의 구성요소를 거의 동일하다
 구성요소는 Board, BLE Chipset, Battery로 구분 할 수 있다.
+
+#### 4-1 BLE Chipset
+대표적으로  CSR, Nordic, Ti,  Broadcom 등의 업체에서 칩셋을 공급하고 있습니다.
+특히 Nordic은 BLE 4.2 칩셋을 출시하며,  시장 대응이 빠르게 대처 하고 있습니다.
+
+#### 4-2 Battery
+리튬전지 (CR2450)
+– 동전만한 크기로 작다는 장점이 있지만 수명이 1년 이내로 짧은 편입니다.
+AA전지
+– 배터리 수명이 상대적으로 길지만, 디바이스가 리듐전지 보다는 커진다는 단점이 있습니다.
+외부전원
+– USB나 외부 전원공급을 통해 안전적으로 전원관리를 할 수 있지만, 오프라인의 특성 상 설치가 어려울 수 있습니다.
