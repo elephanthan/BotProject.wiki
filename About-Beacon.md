@@ -1,5 +1,5 @@
 ### 1. 비콘이란?
-A beacon is a small device that transmits a Bluetooth signal at regular intervals. This signal is broadcast in a certain format, a communication protocol that describes the string of characters and numbers that make up the signal.
+비콘은 Bluetooth신호를 정기적으로 전송하는 작은 장치입니다. 이 신호는 특정 형식, 즉 통신 프로토콜에 의거하여 문자열과 숫자로 이루어진 신호를 브로드캐스트합니다.
 
 ### 2. 비콘 SDK의 수신 신호 관리
 #### 2-1 Monitoring
