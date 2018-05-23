@@ -6,6 +6,11 @@
 #### 2-1. iBeacon (Apple)
 In December 2013, Apple announced iBeacon: the first beacon protocol in the market. iBeacon works with Apple's iOS and Google's Android. The beacon using the iBeacon protocol transmits a so-called UUID. The UUID is a string of 24 numbers, which communicate with an installed Mobile App.
 
+Advantages:
+- Widely supported;
+- Simple and easy to implement;
+- Reliable performance on iOS.
+
 #### 2-2. Eddystone (Google)
 Google announced Eddystone in July 2015, after it was renamed from its former name UriBeacon. Beacons with support from Eddystone are able to transmit three different frame-types, which work with both iOS and Android.A single beacon can transmit one, two or all three frametypes. The three frametypes are:
 
