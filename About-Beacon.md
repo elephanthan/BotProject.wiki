@@ -15,30 +15,27 @@ UID (similar to Apple's UUID): a 16 digit string of characters, which can identi
 TLM: sensor and administrative data from the beacon itself is communicated through telemetry. Currently, examples include the beacon's battery level and its temperature.
 
 Advantages:
-
-Widely supported;
-Simple and easy to implement;
-Reliable performance on iOS.
+- Widely supported;
+- Simple and easy to implement;
+- Reliable performance on iOS.
 
 #### 2-3 AltBeacon (Radius Networks)
-Radius Networks announced AltBeacon in July 2014. This open source beacon protocol was designed to overcome the issue of protocols favouring one vendor over the other.[4]
+Radius Networks announced AltBeacon in July 2014. This open source beacon protocol was designed to overcome the issue of protocols favouring one vendor over the other.
 
 Advantages:
-
-Open source;
-Compatibility with other mobile operating platforms;
-More flexibility with a customizable source code.
+- Open source;
+- Compatibility with other mobile operating platforms;
+- More flexibility with a customizable source code.
 
 #### 2-4 GeoBeacon (Tecno-World)
-Tecno-World (Pitius Tec S.L., Manufacture-ID 0x015C) announced GeoBeacon in July 2017. This open source beacon protocol was designed for usage in GeoCaching applications due the very compact type of data storage.[5]
+Tecno-World (Pitius Tec S.L., Manufacture-ID 0x015C) announced GeoBeacon in July 2017. This open source beacon protocol was designed for usage in GeoCaching applications due the very compact type of data storage.
 
 Advantages:
-
-Open source;
-Compatibility with other mobile operating platforms;
-High resolution coordinates
-TLM-Data support (Battery life)
-8 Bytes of user data 
+- Open source
+- Compatibility with other mobile operating platforms;
+- High resolution coordinates
+- TLM-Data support (Battery life)
+- 8 Bytes of user data 
 
 ### 2. 비콘 SDK의 수신 신호 관리
 #### 2-1 Monitoring
